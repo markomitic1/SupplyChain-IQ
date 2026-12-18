@@ -1,0 +1,2 @@
+Platform,Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,TP,TN,FP,FN,Test_Orders
+KNIME,Random Forest,0.705,0.828,0.612,0.704,0.767,4412,4452,918,2798,12580
